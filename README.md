@@ -42,8 +42,9 @@ text. LinkedIn confirms it is visible to anyone on or off LinkedIn. The post
 contains the capstone repository link and distinguishes historical diary
 observations from provider churn.
 
-The headline is prepared but not saved: LinkedIn requires an industry selection
-before accepting the edit. Approval for the additional industry field is pending.
+The professional headline was saved and verified on the live profile on
+7 December 2026: **Aspiring Junior Data Analyst | Python, SQL and pandas | Data Visualisation | Business and Finance**.
+The author approved the required industry category, **Data Infrastructure and Analytics**.
 
 ## Assignment repositories
 
@@ -64,10 +65,10 @@ README files are accessible in all five assignment repositories:
 | Five technical answers and two STAR stories | Practice material complete; rehearse in the author's own words |
 | Capstone and two assignment repositories pinned | Complete |
 | LinkedIn capstone post | Published with chart and live post permalink |
-| LinkedIn professional headline | Prepared; saving requires approval for the mandatory industry category |
+| LinkedIn professional headline | Saved and verified on the live profile; required industry category approved by the author |
 | Interview with a peer or mentor | Author reports discussion with ADEN ISSACK on 5 December 2026, approximately 10:00-10:30 am |
 | Reflection on the real interview | Complete from the author's confirmed self-assessment, with a dated seven-day practice plan |
 
-The remaining profile task is saving the professional headline after the required
-industry choice is approved. The preparation guide remains available for further
-practice; meeting details in the reflection are author-reported.
+The required career-pack files, published LinkedIn post, professional headline
+and pinned projects are in place. Meeting details in the reflection are
+author-reported. The preparation guide remains available for further practice.

@@ -6,11 +6,11 @@ https://www.linkedin.com/in/aden-ahmed-mohamed-a7715938a
 The capstone post was published on 7 December 2026:
 https://www.linkedin.com/feed/update/urn:li:activity:7535800639717572608/
 
-The headline below remains prepared but unsaved. LinkedIn requires an industry
-category before saving; approval to select Data Infrastructure and Analytics is
-pending. No completed headline change is claimed.
+The professional headline was saved on 7 December 2026 and verified after
+reloading the live profile. The author approved the required industry category,
+Data Infrastructure and Analytics.
 
-## Suggested headline
+## Saved headline
 
 Aspiring Junior Data Analyst | Python, SQL and pandas | Data Visualisation | Business and Finance
 
