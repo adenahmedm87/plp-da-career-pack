@@ -1,26 +1,33 @@
 # Mock interview reflection
 
-**Status: preparation complete; interview and reflection not yet completed.**
+**Candidate:** ADEN AHMED MOHAMED  
+**Interviewer:** ADEN ISSACK  
+**Date:** Saturday, 5 December 2026  
+**Time:** Approximately 10:00-10:30 am, as reported by the candidate  
+**Duration:** Approximately 30 minutes
 
-The intended interviewer is **ADEN ISSACK**. No date, duration, feedback or
-completed interview is claimed. Use [the 20-minute guide](mock_interview_guide.md),
-then replace this preparation note with an honest account of the discussion.
+## What went well
 
-## Details to record after the interview
+My strengths were explaining findings in business terms and recognising
+data-quality problems and limitations. I could connect the analysis to the
+decision a stakeholder needs to make, rather than only describe tables and
+code. I also recognised that a result needs to be interpreted alongside the
+quality and limits of the underlying data.
 
-- Actual interviewer and date.
-- Actual duration and whether the discussion was in person, by phone or online.
-- Two things that went well, with examples from the answers.
-- One or two areas to improve, based on the interviewer's feedback.
-- A concrete practice plan with a date for the next attempt.
+## What I will improve
 
-## Practice plan
+I need to improve my confidence when explaining the reasoning behind the code
+without reading prepared answers. My priority is to explain a LEFT JOIN, the
+cleaning decisions and the statistical test in clear, simple words.
 
-1. Before the interview, explain LEFT JOIN and a p-value aloud without notes.
-2. Rehearse each STAR story in about 90 seconds, using only verified figures.
-3. During the interview, ask ADEN ISSACK to note unclear terms or long answers.
-4. Afterward, rewrite the least clear answer in plain language and rehearse it
-   three times. Agree a follow-up session within seven days of the interview.
+## Concrete practice plan
 
-This file is deliberately not a completed reflection and should be finalised
-before submitting Career Pack 6B.
+From 8 to 14 December 2026, I will practise a three-minute code walk-through
+each day. I will spend about one minute each on the join,
+cleaning decisions and statistical comparison. I will first explain the purpose
+in plain language, then point to the relevant code and describe one limitation.
+I will ask ADEN ISSACK to review the walk-through again and identify any parts
+that are unclear. I will use that feedback to revise the explanation and repeat it.
+
+This reflection records the meeting details and self-assessment confirmed by
+the candidate.

@@ -1,9 +1,14 @@
-# LinkedIn updates ready for review
+# LinkedIn publication and profile update
 
 Profile supplied by the author:
 https://www.linkedin.com/in/aden-ahmed-mohamed-a7715938a
 
-These are drafts, not a claim that the profile has been changed or a post published.
+The capstone post was published on 7 December 2026:
+https://www.linkedin.com/feed/update/urn:li:activity:7535800639717572608/
+
+The headline below remains prepared but unsaved. LinkedIn requires an industry
+category before saving; approval to select Data Infrastructure and Analytics is
+pending. No completed headline change is claimed.
 
 ## Suggested headline
 
@@ -35,8 +40,8 @@ data analyst.
 
 #DataAnalytics #Python #SQL #PLP #Fintech
 
-## Image and completion step
+## Published image
 
-Attach the capstone's [one-page visual report](https://github.com/adenahmedm87/plp-capstone-b-aden-mohamed/blob/main/reports/visual_report.png).
-After publishing the post, copy its actual permalink into this repository's
-README. A profile link is not a substitute for the required capstone-post link.
+The post includes the capstone's [one-page visual report](https://github.com/adenahmedm87/plp-capstone-b-aden-mohamed/blob/main/reports/visual_report.png),
+with alternative text describing the figures, historical scope, decision and
+limitations. Its actual permalink is also recorded in this repository's README.

@@ -23,8 +23,8 @@ The following three repositories were pinned on the GitHub profile on
 - [Editable CV - Word](cv/Aden_Mohamed_CV.docx)
 - [Five technical answers and two STAR practice stories](interview_prep.md)
 - [Twenty-minute peer interview guide](mock_interview_guide.md)
-- [Mock interview reflection - not yet completed](mock_interview_reflection.md)
-- [LinkedIn headline and capstone-post draft](linkedin_draft.md)
+- [Completed mock interview reflection](mock_interview_reflection.md)
+- [LinkedIn post and headline status](linkedin_draft.md)
 - [Evidence behind CV project figures](project_evidence.md)
 
 The public CV uses LinkedIn and GitHub as contact routes. The original supplied
@@ -36,10 +36,14 @@ or commercial client achievements.
 
 ## LinkedIn capstone post
 
-**Actual post link: not yet available.** The profile URL above is not the required
-post permalink. Review [the prepared post](linkedin_draft.md), publish it with
-the capstone chart, then replace this status with the actual post link. No
-LinkedIn profile edit or published post is claimed here.
+[Read the published capstone post](https://www.linkedin.com/feed/update/urn:li:activity:7535800639717572608/).
+Published on 7 December 2026 with the one-page PesaPulse chart and alternative
+text. LinkedIn confirms it is visible to anyone on or off LinkedIn. The post
+contains the capstone repository link and distinguishes historical diary
+observations from provider churn.
+
+The headline is prepared but not saved: LinkedIn requires an industry selection
+before accepting the edit. Approval for the additional industry field is pending.
 
 ## Assignment repositories
 
@@ -59,10 +63,11 @@ README files are accessible in all five assignment repositories:
 | Updated CV with quantified project achievements | Complete |
 | Five technical answers and two STAR stories | Practice material complete; rehearse in the author's own words |
 | Capstone and two assignment repositories pinned | Complete |
-| LinkedIn headline and capstone post | Draft ready; actual update and post permalink pending |
-| Twenty-minute interview with a peer or mentor | Guide ready for ADEN ISSACK; actual discussion pending |
-| Reflection on the real interview | Pending the interview and genuine feedback |
+| LinkedIn capstone post | Published with chart and live post permalink |
+| LinkedIn professional headline | Prepared; saving requires approval for the mandatory industry category |
+| Interview with a peer or mentor | Author reports discussion with ADEN ISSACK on 5 December 2026, approximately 10:00-10:30 am |
+| Reflection on the real interview | Complete from the author's confirmed self-assessment, with a dated seven-day practice plan |
 
-Complete the two participation items before treating 6B as fully submission-ready.
-No interview date, duration, interviewer feedback or completed mock interview
-has been invented.
+The remaining profile task is saving the professional headline after the required
+industry choice is approved. The preparation guide remains available for further
+practice; meeting details in the reflection are author-reported.
